@@ -6,13 +6,13 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
 public class BaseTest {
-    public WebDriver driver;
+    public WebDriver browser;
     @BeforeMethod
     public void setup(){
-         driver = new ChromeDriver();
+         browser = new ChromeDriver();
     }
     @AfterMethod
     public void close(){
-        driver.quit();
+        browser.quit();
     }
 }

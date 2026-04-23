@@ -13,6 +13,6 @@ public class BaseTest {
     }
     @AfterMethod
     public void close(){
-        browser.quit();
+        //browser.quit();
     }
 }
